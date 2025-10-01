@@ -91,7 +91,7 @@ export default function Franchise() {
           <p className="text-xl mb-8 opacity-90">
             Take the first step towards owning your own Timya's franchise
           </p>
-          <Link to="/contact" className="btn bg-white text-[--color-brand] hover:bg-slate-100">
+          <Link to="/contact" className="inline-flex items-center justify-center px-10 py-5 rounded-lg font-bold text-xl bg-white text-red-600 border-4 border-white hover:bg-yellow-50 transition-all shadow-2xl hover:shadow-[0_20px_60px_rgba(0,0,0,0.4)]">
             Apply for Franchise
           </Link>
         </div>

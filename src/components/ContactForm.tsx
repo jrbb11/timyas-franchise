@@ -38,7 +38,7 @@ export default function ContactForm() {
                 required
                 value={formData.name}
                 onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                className="w-full px-4 py-2 border-2 border-slate-300 rounded-lg focus:outline-none focus:border-[--color-brand]"
+                className="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:outline-none focus:border-[--color-brand] focus:ring-2 focus:ring-red-100"
               />
             </div>
             <div>
@@ -51,7 +51,7 @@ export default function ContactForm() {
                 required
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                className="w-full px-4 py-2 border-2 border-slate-300 rounded-lg focus:outline-none focus:border-[--color-brand]"
+                className="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:outline-none focus:border-[--color-brand] focus:ring-2 focus:ring-red-100"
               />
             </div>
           </div>
@@ -77,10 +77,13 @@ export default function ContactForm() {
               rows={4}
               value={formData.message}
               onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-              className="w-full px-4 py-2 border-2 border-slate-300 rounded-lg focus:outline-none focus:border-[--color-brand]"
+              className="w-full px-4 py-3 border-2 border-slate-300 rounded-lg focus:outline-none focus:border-[--color-brand] focus:ring-2 focus:ring-red-100"
             />
           </div>
-          <button type="submit" className="btn w-full md:w-auto px-8">
+          <button 
+            type="submit" 
+            className="w-full inline-flex items-center justify-center px-10 py-5 rounded-xl font-bold text-xl bg-red-600 text-white hover:bg-red-700 focus:outline-none focus:ring-4 focus:ring-red-300 transition-all shadow-2xl hover:shadow-[0_25px_50px_-12px_rgba(0,0,0,0.5)] border-4 border-red-600"
+          >
             Submit Application
           </button>
         </form>

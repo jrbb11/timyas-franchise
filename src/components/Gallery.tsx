@@ -1,12 +1,3 @@
-const placeholders = [
-  { title: "Franchise Store", emoji: "🏪" },
-  { title: "Fresh Lechon Manok", emoji: "🍗" },
-  { title: "Expert Training", emoji: "👨‍🍳" },
-  { title: "Happy Customers", emoji: "😊" },
-  { title: "Grand Opening", emoji: "🎉" },
-  { title: "Quality Service", emoji: "⭐" },
-];
-
 export default function Gallery() {
   return (
     <section className="py-20 bg-slate-50">
@@ -19,21 +10,9 @@ export default function Gallery() {
             See our thriving franchises across the Philippines
           </p>
         </div>
-        
-        {/* Placeholder Grid */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
-          {placeholders.map((item, index) => (
-            <div
-              key={index}
-              className="aspect-square rounded-[--radius-card] bg-gradient-to-br from-slate-200 to-slate-100 flex items-center justify-center hover:scale-105 transition-transform shadow-md"
-            >
-              <div className="text-6xl">{item.emoji}</div>
-            </div>
-          ))}
-        </div>
 
         {/* Featured Branch Photo - Full Width */}
-        <div className="mt-12">
+        <div>
           <div className="rounded-[--radius-card] overflow-hidden shadow-2xl">
             <img
               src="/044-Linga-Pila-Laguna-2048x1236.png"
